@@ -11,6 +11,34 @@ The program suggests potential friends based on mutual connections. Users with m
 3. Count mutual friends.
 4. Rank recommendations based on mutual connections.
 
+
+## My Problem-Solving Approach
+
+Before writing the Python code, I first tried to understand how the recommendation logic works.
+
+I used a simple graph to represent users and their friendships. Each circle represents a user, and each connecting line represents a friendship.
+
+While studying the graph, I understood that if two users have common friends, they might have a chance of becoming friends too.
+
+Instead of directly jumping into coding, I broke the problem into smaller steps:
+
+1. First, find the selected user's direct friends.
+2. Then, find the friends of those direct friends.
+3. Exclude users who are already friends with the selected user.
+4. Count how many mutual friends each suggested user has.
+5. Use that count as the recommendation score.
+6. Finally, sort the suggestions based on their scores.
+
+The main idea I understood was that **the more mutual friends two users have, the higher their recommendation score**.
+
+I wrote these notes to understand the logic visually before implementing it in Python. This helped me connect the problem statement with the actual algorithm.
+
+### My Handwritten Notes
+
+These are my initial notes explaining how I understood the problem and developed the recommendation logic.
+
+![My handwritten problem-solving notes](problem-solving-notes.jpg)
+
 ## Dataset
 - `massive_data.json` – Cleaned social network dataset containing user IDs, names, friends, and liked pages.
 - `solution.ipynb` – Python implementation of the recommendation algorithm.
